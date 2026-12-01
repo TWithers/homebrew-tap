@@ -1,30 +1,30 @@
 class Termslack < Formula
   desc "Terminal Slack client: read and write in your channels and DMs from the keyboard"
   homepage "https://github.com/TWithers/termslack"
-  version "0.4.1"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/TWithers/termslack/releases/download/v0.4.1/termslack-0.4.1-darwin-arm64.tar.gz"
-      sha256 "ab5714597e9eade5c335d08716b633bf174fb6228ed8e0677fef4cd410d4182a"
+      url "https://github.com/TWithers/termslack/releases/download/v0.5.0/termslack-0.5.0-darwin-arm64.tar.gz"
+      sha256 "75e366bc47bca63313029a3a8e130b5428c05f4422431b7897b869d1ec005c7d"
     end
 
     on_intel do
-      url "https://github.com/TWithers/termslack/releases/download/v0.4.1/termslack-0.4.1-darwin-x64.tar.gz"
-      sha256 "4b4d4ef5fc2f69c70ebc0e0f3f031e91260ac0bd2220b2caed7f51fe2fa53752"
+      url "https://github.com/TWithers/termslack/releases/download/v0.5.0/termslack-0.5.0-darwin-x64.tar.gz"
+      sha256 "fe2006a1d774149cd5d6c59bc72c016d9f81f996c793d5776a48ce9ad2da7c59"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TWithers/termslack/releases/download/v0.4.1/termslack-0.4.1-linux-arm64.tar.gz"
-      sha256 "9241c64723a5c53e970afe1652fd32b884fc0a3f07435231609079bc9425c71c"
+      url "https://github.com/TWithers/termslack/releases/download/v0.5.0/termslack-0.5.0-linux-arm64.tar.gz"
+      sha256 "f755587ef7824035371892e3058888642f92bee866d6f3f3bab54f49fe9bdc67"
     end
 
     on_intel do
-      url "https://github.com/TWithers/termslack/releases/download/v0.4.1/termslack-0.4.1-linux-x64.tar.gz"
-      sha256 "5467276303c7fbce6bb83781ac2b289284b33bd0e6d8de4f0a62877644301282"
+      url "https://github.com/TWithers/termslack/releases/download/v0.5.0/termslack-0.5.0-linux-x64.tar.gz"
+      sha256 "ff1b537efaf49f0b702db4dea453a876e5596ba8caeff54b9239f6fd804b0db0"
     end
   end
 
